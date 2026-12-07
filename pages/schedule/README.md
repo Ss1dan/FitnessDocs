@@ -4,4 +4,4 @@
 
 Выберите удобное время:
 
-[Утренние тренировки](https://ss1dan.github.io/FitnessDocs/main/pages/schedule/morning.md)
+[Утренние трегировки](https://raw.githubusercontent.com/Ss1dan/FitnessDocs/refs/heads/main/pages/schedule/morning.md)
